@@ -143,7 +143,7 @@ fun GameScreen() {
 
     fun spawnStage(idx: Int) {
         enemies.clear()
-        val (_, count, spd) = stages[idx]
+        val (unusedArg, count, spd) = stages[idx]
         repeat(count) { i ->
             val lane = (i % 6) / 6f + 0.1f
             val row = 0.12f + (i / 6) * 0.12f
@@ -208,7 +208,7 @@ fun GameScreen() {
         Canvas(modifier = Modifier.fillMaxSize()) {
             val w = size.width
             val h = size.height
-            val _ = tick
+            val unusedArg = tick
 
             // الأعداء
             enemies.forEach { e ->
@@ -281,4 +281,5 @@ fun GameScreen() {
         }
     }
 }
+
 
